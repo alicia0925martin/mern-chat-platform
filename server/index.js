@@ -6,8 +6,8 @@ const { Server } = require("socket.io");
 const app = express();
 
 const allowedOrigins = [
-  "https://mern-chat-api-azure.vercel.app", //  Production Site
-  "http://localhost:5173"                    //  Local Development
+  "https://mern-chat-api-azure.vercel.app", 
+  "http://localhost:5173"                    
 ];
 
 app.use(cors({
